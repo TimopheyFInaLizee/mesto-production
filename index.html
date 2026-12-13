@@ -8,7 +8,7 @@
     />
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
-    <script type="module" crossorigin src="./assets/index-DBwX18m_.js"></script>
+    <script type="module" crossorigin src="./assets/index-DCvHbmaq.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-JS8zl7pS.css">
   </head>
   <body class="page">
@@ -40,6 +40,7 @@
       <footer class="footer page__section">
         <p class="footer__copyright">© 2025 Mesto Russia</p>
       </footer>
+
 
       <div class="popup popup_type_edit">
         <div class="popup__content">
@@ -78,6 +79,7 @@
         </div>
       </div>
 
+
       <div class="popup popup_type_new-card">
         <div class="popup__content">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
@@ -115,6 +117,7 @@
         </div>
       </div>
 
+
       <div class="popup popup_type_image">
         <div class="popup__content popup__content_content_image">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
@@ -122,6 +125,7 @@
           <p class="popup__caption"></p>
         </div>
       </div>
+
 
       <div class="popup popup_type_edit-avatar">
         <div class="popup__content">
@@ -149,17 +153,21 @@
         </div>
       </div>
 
+
       <div class="popup popup_type_info">
         <div class="popup__content popup__content_content_info">
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
-          <h3 class="popup__title"></h3>
+          <h3 class="popup__title">Информация о карточке</h3>
           <dl class="popup__info"></dl>
 
-          <h4 class="popup__text"></h4>
+
+          <h4 class="popup__text">Лайкнули:</h4>
           <ul class="popup__list"></ul>
         </div>
       </div>
     </div>
+
+
 
 
     <template id="card-template">
@@ -179,12 +187,14 @@
       </li>
     </template>
 
+
     <template id="popup-info-definition-template">
       <div class="popup__info-item">
         <dt class="popup__info-term"></dt>
         <dd class="popup__info-description"></dd>
       </div>
     </template>
+
 
     <template id="popup-info-user-preview-template">
       <li class="popup__list-item popup__list-item_type_badge"></li>
